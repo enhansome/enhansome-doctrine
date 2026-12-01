@@ -16,7 +16,7 @@
             "language": "PHP",
             "license": "MIT",
             "last_commit": "2026-11-27T10:49:12Z",
-            "open_issues": 142,
+            "open_issues": 143,
             "owner": "doctrine",
             "repo": "migrations",
             "stars": 4756,
@@ -37,7 +37,7 @@
             "language": "PHP",
             "license": "MIT",
             "last_commit": "2026-11-23T13:14:02Z",
-            "open_issues": 60,
+            "open_issues": 59,
             "owner": "doctrine-extensions",
             "repo": "DoctrineExtensions",
             "stars": 4130,
@@ -121,7 +121,7 @@
             "id": 69656744,
             "language": "PHP",
             "license": "MIT",
-            "last_commit": "2026-11-23T13:12:53Z",
+            "last_commit": "2026-12-01T00:01:31Z",
             "open_issues": 11,
             "owner": "martin-georgiev",
             "repo": "postgresql-for-doctrine",
@@ -368,7 +368,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T23:16:34.802Z",
+    "last_updated": "2026-12-01T07:50:24.018Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of amazingly awesome Doctrine 2 ORM related libraries, resources and shiny things.",
