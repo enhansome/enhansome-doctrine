@@ -16,7 +16,7 @@
             "language": "PHP",
             "license": "MIT",
             "last_commit": "2026-11-27T10:49:12Z",
-            "open_issues": 143,
+            "open_issues": 144,
             "owner": "doctrine",
             "repo": "migrations",
             "stars": 4756,
@@ -368,7 +368,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T07:50:24.018Z",
+    "last_updated": "2026-12-02T14:32:42.342Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of amazingly awesome Doctrine 2 ORM related libraries, resources and shiny things.",
