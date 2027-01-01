@@ -58,15 +58,15 @@ A curated list of amazingly awesome Doctrine ORM libraries, resources and shiny 
 
 ## Related Projects
 
-* [Doctrine Database Migrations Library - Official](https://github.com/doctrine/migrations) ⭐ 4,756 | 🐛 144 | 🌐 PHP | 📅 2026-11-27
-* [Doctrine2 Behavioral Extensions](https://github.com/Atlantic18/DoctrineExtensions) ⭐ 4,130 | 🐛 59 | 🌐 PHP | 📅 2026-11-23
-* [Doctrine2 Behaviors](https://github.com/KnpLabs/DoctrineBehaviors) ⭐ 917 | 🐛 42 | 🌐 PHP | 📅 2026-11-27
+* [Doctrine Database Migrations Library - Official](https://github.com/doctrine/migrations) ⭐ 4,757 | 🐛 164 | 🌐 PHP | 📅 2026-12-16
+* [Doctrine2 Behavioral Extensions](https://github.com/Atlantic18/DoctrineExtensions) ⭐ 4,128 | 🐛 57 | 🌐 PHP | 📅 2026-12-21
+* [Doctrine2 Behaviors](https://github.com/KnpLabs/DoctrineBehaviors) ⭐ 915 | 🐛 42 | 🌐 PHP | 📅 2026-11-27
 * [Doctrine UUID](https://github.com/ramsey/uuid-doctrine) ⭐ 899 | 🐛 11 | 🌐 PHP | 📅 2024-08-26 - Allow the use of a ramsey/uuid UUID as Doctrine field type.
-* [PostgreSQL enhancements for Doctrine2](https://github.com/martin-georgiev/postgresql-for-doctrine) ⭐ 464 | 🐛 11 | 🌐 PHP | 📅 2026-12-01 - Provides support for advanced data types (json, josnb, arrays), text search, array operators and jsonb specific functions.
-* [Doctrine Specification](https://github.com/Happyr/Doctrine-Specification) ⭐ 449 | 🐛 17 | 🌐 PHP | 📅 2026-07-28 - Gives you a new way for writing queries
-* [Doctrine Spesification](https://github.com/Happyr/Doctrine-Specification) ⭐ 449 | 🐛 17 | 🌐 PHP | 📅 2026-07-28 - This library gives you a new way for writing queries. Using the Specification pattern you will get small Specification classes that are highly reusable.
+* [PostgreSQL enhancements for Doctrine2](https://github.com/martin-georgiev/postgresql-for-doctrine) ⭐ 469 | 🐛 6 | 🌐 PHP | 📅 2026-12-28 - Provides support for advanced data types (json, josnb, arrays), text search, array operators and jsonb specific functions.
+* [Doctrine Specification](https://github.com/Happyr/Doctrine-Specification) ⭐ 449 | 🐛 18 | 🌐 PHP | 📅 2026-07-28 - Gives you a new way for writing queries
+* [Doctrine Spesification](https://github.com/Happyr/Doctrine-Specification) ⭐ 449 | 🐛 18 | 🌐 PHP | 📅 2026-07-28 - This library gives you a new way for writing queries. Using the Specification pattern you will get small Specification classes that are highly reusable.
 * [Doctrine2 Spatial](https://github.com/creof/doctrine2-spatial) ⭐ 272 | 🐛 52 | 🌐 PHP | 📅 2026-07-02 - Multi-platform support for spatial types and functions
-* [Sonata Doctrine Extensions](https://github.com/sonata-project/sonata-doctrine-extensions) ⭐ 266 | 🐛 2 | 🌐 PHP | 📅 2026-11-23
+* [Sonata Doctrine Extensions](https://github.com/sonata-project/sonata-doctrine-extensions) ⭐ 266 | 🐛 1 | 🌐 PHP | 📅 2026-12-03
 * [Doctrine DBAL Postgresql](https://github.com/opsway/doctrine-dbal-postgresql) ⭐ 162 | 🐛 9 | 🌐 PHP | 📅 2025-01-10 - Add JSON query support to Doctrine DBAL and DQL
 * [DDD Embeddables](https://github.com/biberlabs/ddd-embeddables) ⭐ 65 | 🐛 3 | 🌐 PHP | 📅 2022-10-10 - A collection of reusable value objects written in PHP and targeting versions 5.6 and above.
 * [Doctrine Encrypted Column](https://github.com/carnage/doctrine-encrypted-column) ⭐ 36 | 🐛 3 | 🌐 PHP | 📅 2017-09-29 - Provides a secure way to encrypt data in doctrine. Framework agnostic, Libsodium.
@@ -93,4 +93,4 @@ To the extent possible under law, [Biberlabs](http://biberlabs.com) has waived a
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2027-01-01._
